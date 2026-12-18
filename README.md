@@ -41,3 +41,7 @@ La documentación oficial recomendada para la exposición es la guía de ASP.NET
 ## Contacto
 
 Completar con el nombre, correo y enlaces GitHub del equipo antes de publicar.
+
+## Despliegue en Render
+
+El repositorio incluye `Dockerfile` y `render.yaml`. En Render se debe seleccionar **New > Blueprint**, conectar el repositorio `PabloT41/Vendedor_Ventas_Reglas` y confirmar el servicio `vendedor-ventas-reglas`. La aplicación escucha en el puerto 8080 y utiliza datos semilla si `DefaultConnection` permanece vacío.
